@@ -1,0 +1,29 @@
+const loginForm = document.getElementById('loginForm');
+
+loginForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const email = document.getElementById('email').value;
+    const password = document.getElementById('password').value;
+
+    try {
+        const response = await fetch('/api/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email, password})
+        });
+
+        const data = await response.json();
+
+        if(data.success){
+            // Başarılı giriş sonrası yönlendirme
+            window.location.href = '/users';
+        } else {
+            alert(data.message || "Giriş sırasında bir hata oluştu!");
+        }
+
+    } catch (error) {
+        console.error("Login Error:", error);
+        alert("Sunucu ile bağlantı kurulamadı.");
+    }
+});

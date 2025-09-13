@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Kullanıcılar</title>
+</head>
+<body>
+<h1>Kullanıcı Listesi</h1>
+<!-- Yeni kullanıcı formu -->
+<h2>Yeni Kullanıcı Ekle</h2>
+<form th:action="@{/users/create}" method="post">
+    <input type="text" name="fullName" placeholder="Ad Soyad" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Şifre" required>
+    <select name="role">
+        <option value="buyer">Buyer</option>
+        <option value="seller">Seller</option>
+        <option value="admin">Admin</option>
+    </select>
+    <button type="submit">Ekle</button>
+</form>
+<!-- Kullanıcı listesi -->
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Ad Soyad</th>
+        <th>Email</th>
+        <th>Rol</th>
+        <th>İşlem</th>
+    </tr>
+    <tr th:each="user : ${users}">
+        <td th:text="${user['id']}"></td>
+        <td th:text="${user['fullName']}"></td>
+        <td th:text="${user['email']}"></td>
+        <td th:text="${user['role']}"></td>
+        <td>
+            <form th:action="@{/users/delete/{id}(id=${user['id']})}" method="post" style="display:inline;">
+                <button type="submit">Sil</button>
+            </form>
+        </td>
+    </tr>
+</table>
+
+<tr th:each="user : ${users}">
+    <td th:text="${user['id']}"></td>
+    <td>
+        <form th:action="@{/users/update/{id}(id=${user['id']})}" method="post">
+            <input type="text" name="fullName" th:value="${user['fullName']}" required>
+            <input type="email" name="email" th:value="${user['email']}" required>
+            <input type="password" name="password" th:value="${user['password']}" required>
+            <select name="role">
+                <option value="buyer" th:selected="${user['role'] == 'buyer'}">Buyer</option>
+                <option value="seller" th:selected="${user['role'] == 'seller'}">Seller</option>
+                <option value="admin" th:selected="${user['role'] == 'admin'}">Admin</option>
+            </select>
+            <button type="submit">Güncelle</button>
+        </form>
+    </td>
+    <td>
+        <form th:action="@{/users/delete/{id}(id=${user['id']})}" method="post" style="display:inline;">
+            <button type="submit">Sil</button>
+        </form>
+    </td>
+</tr>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b3dabcca-9c29-4805-96cd-f091c56d6dc5" name="Changes" comment="son" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Exception" />
+        <option value="Interface" />
+        <option value="Class" />
+        <option value="package-info" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;HamzaCjcek&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/HamzaCjcek/api.git&quot;,
+    &quot;accountId&quot;: &quot;a6ad936e-397d-4655-bb30-f8175356513b&quot;
+  },
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
+    },
+    &quot;owner&quot;: &quot;HamzaCjcek&quot;,
+    &quot;repository&quot;: &quot;api&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="328sgcXMUnJmLWVw952aXh3Hk9j" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.ApiApplication.executor": "Run",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\hello\Desktop\Tarım Sepeti\api\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="ApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="api" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.project.api.ApiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b3dabcca-9c29-4805-96cd-f091c56d6dc5" name="Changes" comment="" />
+      <created>1756813646158</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756813646158</updated>
+      <workItem from="1756813647264" duration="8545000" />
+      <workItem from="1756835230308" duration="3695000" />
+      <workItem from="1756840260926" duration="14000" />
+      <workItem from="1756977072123" duration="6058000" />
+      <workItem from="1757000101999" duration="4033000" />
+      <workItem from="1757015687815" duration="4000" />
+      <workItem from="1757019593394" duration="628000" />
+      <workItem from="1757068235577" duration="127000" />
+      <workItem from="1757068400169" duration="4698000" />
+      <workItem from="1757075863642" duration="278000" />
+      <workItem from="1757078128155" duration="1484000" />
+      <workItem from="1757088361214" duration="2628000" />
+      <workItem from="1757091631644" duration="2105000" />
+      <workItem from="1757094203534" duration="833000" />
+      <workItem from="1757095208094" duration="736000" />
+      <workItem from="1757152732381" duration="8125000" />
+      <workItem from="1757177954641" duration="641000" />
+      <workItem from="1757178694234" duration="104000" />
+      <workItem from="1757178948969" duration="141000" />
+      <workItem from="1757234721074" duration="249000" />
+      <workItem from="1757247135066" duration="1219000" />
+      <workItem from="1757249784149" duration="816000" />
+      <workItem from="1757251498581" duration="3636000" />
+      <workItem from="1757255179187" duration="5000" />
+      <workItem from="1757255190399" duration="753000" />
+      <workItem from="1757255985215" duration="481000" />
+      <workItem from="1757256545695" duration="3087000" />
+      <workItem from="1757259715692" duration="439000" />
+      <workItem from="1757260230923" duration="316000" />
+      <workItem from="1757260919529" duration="893000" />
+      <workItem from="1757263807174" duration="4946000" />
+      <workItem from="1757268830413" duration="5000" />
+      <workItem from="1757268888578" duration="4438000" />
+      <workItem from="1757274148782" duration="2161000" />
+      <workItem from="1757318206829" duration="1525000" />
+      <workItem from="1757320433798" duration="10161000" />
+      <workItem from="1757332934437" duration="3397000" />
+      <workItem from="1757337694561" duration="2751000" />
+      <workItem from="1757342606997" duration="38000" />
+      <workItem from="1757343007427" duration="17989000" />
+      <workItem from="1757414377239" duration="6969000" />
+      <workItem from="1757422124765" duration="10946000" />
+      <workItem from="1757503383958" duration="2472000" />
+      <workItem from="1757506457609" duration="21265000" />
+      <workItem from="1757586966163" duration="2270000" />
+      <workItem from="1757592585713" duration="96000" />
+      <workItem from="1757592885527" duration="1087000" />
+      <workItem from="1757596123317" duration="7503000" />
+      <workItem from="1757605404616" duration="793000" />
+      <workItem from="1757606947146" duration="5000" />
+      <workItem from="1757607835105" duration="2310000" />
+      <workItem from="1757670976419" duration="3565000" />
+      <workItem from="1757686220442" duration="7257000" />
+      <workItem from="1757696877354" duration="142000" />
+      <workItem from="1757699220026" duration="1319000" />
+      <workItem from="1757701644715" duration="1415000" />
+      <workItem from="1757753537354" duration="2316000" />
+      <workItem from="1757756693602" duration="3674000" />
+      <workItem from="1757764227735" duration="1278000" />
+      <workItem from="1757765588910" duration="456000" />
+      <workItem from="1757766384884" duration="819000" />
+    </task>
+    <task id="LOCAL-00001" summary="a">
+      <option name="closed" value="true" />
+      <created>1757414496681</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1757414496681</updated>
+    </task>
+    <task id="LOCAL-00002" summary="son">
+      <option name="closed" value="true" />
+      <created>1757764313364</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1757764313364</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="a" />
+    <MESSAGE value="son" />
+    <option name="LAST_COMMIT_MESSAGE" value="son" />
+  </component>
+</project>
